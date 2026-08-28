@@ -1,45 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OpenUwU</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mshaugh/nerdfont-webfonts@v3.3.0/build/firacode-nerd-font.css">
 <style>
-body {
-  font-family: "FiraCode Nerd Font", monospace;
-}
+  :root {
+    --bg: #0f0f0f;
+    --fg: #ededed;
+    --dim: #888888;
+    --border: #2a2a2a;
+  }
+  
+  * { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+  }
+  
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  
+  main {
+    padding: clamp(2rem, 5vw, 4rem);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  h1 { 
+    font-size: 1.2rem; 
+    font-weight: normal; 
+    margin-bottom: 0.2rem; 
+  }
+  
+  .lead { 
+    color: var(--dim); 
+    margin-bottom: 3rem; 
+  }
+
+  h2 {
+    font-size: 1rem;
+    font-weight: normal;
+    margin: 2.5rem 0 1rem 0;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--dim);
+  }
+
+  ul { 
+    list-style: none; 
+  }
+  
+  li { 
+    margin-bottom: 0.8rem; 
+    display: flex; 
+    gap: 1rem; 
+    flex-wrap: wrap; 
+  }
+  
+  .col-label { 
+    color: var(--fg); 
+    width: 170px; 
+    flex-shrink: 0; 
+  }
+  
+  .col-desc { 
+    color: var(--dim); 
+  }
+
+  a {
+    color: var(--fg);
+    text-decoration: none;
+    box-shadow: 0 1px 0 var(--border);
+    transition: box-shadow 0.15s ease;
+  }
+  
+  a:hover { 
+    box-shadow: 0 1px 0 var(--fg); 
+  }
 </style>
 </head>
 <body>
 
-<h1>OpenUwU</h1>
+<main>
+  <h1>OpenUwU</h1>
+  <p class="lead">Open source org. We build Discord bots and other open source stuff.</p>
 
-<h2>What we are</h2>
-<p>Open source org. We build Discord bots and other open source stuff.</p>
+  <h2>Team</h2>
+  <ul>
+    <li><span class="col-label">founder</span> <a href="https://bre4d777.github.io">bre4d777</a></li>
+    <li><span class="col-label">owner</span> <a href="https://github.com/mooncarli">mooncarli</a></li>
+    <li><span class="col-label">owner</span> <a href="https://github.com/dev-prayag">dev-prayag</a></li>
+  </ul>
 
-<h2>Founder</h2>
-<ul>
-  <li><a href="https://bre4d777.github.io">bre4d777</a></li>
-</ul>
+  <h2>Projects</h2>
+  <ul>
+    <li>
+      <span class="col-label"><a href="https://github.com/OpenUwU/Yukihana">Yukihana</a></span> 
+      <span class="col-desc">—  Discord music bot</span>
+    </li>
+    <li>
+      <span class="col-label"><a href="https://github.com/OpenUwU/assistant-chawn">assistant-chawn</a></span> 
+      <span class="col-desc">— user installable Discord app</span>
+    </li>
+    <li>
+      <span class="col-label"><a href="https://github.com/OpenUwU/anime-readme-quotes">anime-readme-quotes</a></span> 
+      <span class="col-desc">— dynamic SVG quote cards</span>
+    </li>
+    <li>
+      <span class="col-label"><a href="https://github.com/OpenUwU/animeQuotes-offlineDB">animeQuotes-offlineDB</a></span> 
+      <span class="col-desc">— JSON database of anime quotes</span>
+    </li>
+  </ul>
 
-<h2>Owners</h2>
-<ul>
-  <li><a href="https://github.com/mooncarli">mooncarli</a></li>
-  <li><a href="https://github.com/dev-prayag">dev-prayag</a></li>
-</ul>
 
-<h2>Projects</h2>
-<ul>
-  <li><a href="https://github.com/OpenUwU/assistant-chawn">assistant-chawn</a> — user installable Discord app (open source)</li>
-  <li><a href="https://github.com/OpenUwU/anime-readme-quotes">anime-readme-quotes</a> — dynamic SVG anime quote cards for GitHub READMEs</li>
-  <li><a href="https://github.com/OpenUwU/animeQuotes-offlineDB">animeQuotes-offlineDB</a> — community-maintained JSON database of anime quotes</li>
-</ul>
-
-<h2>Links</h2>
-<ul>
-  <li>GitHub: <a href="https://github.com/OpenUwU">github.com/OpenUwU</a></li>
-</ul>
+  <h2>Links</h2>
+  <ul>
+    <li>
+      <span class="col-label">github</span> 
+      <a href="https://github.com/OpenUwU">github.com/OpenUwU</a>
+    </li>
+    <li>
+      <span class="col-label">discord</span> 
+      <a href="https://discord.gg/pVDAJWDNH3">Join Community</a>
+    </li>
+  </ul>
+</main>
 
 </body>
 </html>
